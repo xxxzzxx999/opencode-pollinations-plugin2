@@ -1,7 +1,7 @@
 {
     "name": "opencode-pollinations-plugin",
     "displayName": "Pollinations AI (V5.9)",
-    "version": "5.9.1",
+    "version": "5.9.2",
     "description": "Native Pollinations.ai Provider Plugin for OpenCode",
     "publisher": "pollinations",
     "repository": {
@@ -30,7 +30,7 @@
         "build": "tsc",
         "test": "node scripts/test-suite.cjs",
         "prepare": "npm run build",
-        "package": "npx vsce package"
+        "package": "npx @vscode/vsce package"
     },
     "contributes": {
         "commands": [
@@ -48,8 +48,7 @@
         "dist"
     ],
     "dependencies": {
-        "@opencode-ai/plugin": "^1.0.85",
-        "zod": "^3.22.4"
+        "@opencode-ai/plugin": "^1.1.53"
     },
     "devDependencies": {
         "@types/node": "^20.0.0",
